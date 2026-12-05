@@ -1,9 +1,9 @@
 {
- "bytes": 4426867,
- "content_hash": "4330d33f922b9a12fd5572846fbcc42e2da3b404a49399ed0fd215715c3e6c52",
- "data_as_of": "2026-12-05T18:17:35Z",
- "generated_at": "2026-12-05T18:18:04.745297+00:00",
- "publication_seq": 6551,
+ "bytes": 4426813,
+ "content_hash": "ffaea8d9f25b9055aaa59abf28ec9120ad27dce7b9850f79b67992ba52951965",
+ "data_as_of": "2026-12-05T18:28:13Z",
+ "generated_at": "2026-12-05T18:28:43.246623+00:00",
+ "publication_seq": 6552,
  "schema_version": 2,
  "sections_omitted": []
 }
