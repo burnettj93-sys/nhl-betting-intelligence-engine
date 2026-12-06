@@ -1,9 +1,9 @@
 {
- "bytes": 4236359,
- "content_hash": "9254829815af3f7c1b99eff6852ac7a90f435f7f5d02eca170952624b00c9274",
+ "bytes": 4236114,
+ "content_hash": "078e00fc72360eba2f75e6557a347877834671a79dda54d4579dab9f5d69104c",
  "data_as_of": "2026-12-06T12:35:37Z",
- "generated_at": "2026-12-06T12:36:07.249853+00:00",
- "publication_seq": 6656,
+ "generated_at": "2026-12-06T12:46:08.767576+00:00",
+ "publication_seq": 6657,
  "schema_version": 2,
  "sections_omitted": []
 }
